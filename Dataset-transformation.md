@@ -1,0 +1,1 @@
+All the operations that lead to build a dataset for ICM Meteo CoreML model will be described here.
